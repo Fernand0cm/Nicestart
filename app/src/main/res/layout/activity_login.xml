@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/gradiant"
+    tools:context=".Login">
+
+
+
+    <ImageView
+        android:id="@+id/logo"
+        android:layout_width="80dp"
+        android:layout_height="80dp"
+        android:layout_marginTop="48dp"
+        android:src="@drawable/dollar_foreground"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:tint="@color/Norway3">
+
+    </ImageView>
+
+    <com.google.android.material.textfield.TextInputLayout
+        android:id="@+id/email_layout"
+        style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="32dp"
+        android:textColorHint="@color/Norway5"
+        app:boxStrokeColor="@color/Norway4"
+        app:hintTextColor="@color/Norway4"
+        app:layout_constraintEnd_toStartOf="@+id/guideline_80"
+        app:layout_constraintStart_toStartOf="@+id/guideline_20"
+        app:layout_constraintTop_toBottomOf="@+id/logo"
+        app:startIconDrawable="@android:drawable/ic_dialog_email"
+        app:startIconTint="@color/Norway5">
+
+        <EditText
+            android:id="@+id/email_edit_text"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:inputType="textEmailAddress"
+            android:hint="@string/gmail"
+            android:drawableLeft="@android:drawable/ic_dialog_email"
+            android:layout_gravity="center_horizontal"
+            android:background=""
+            />
+
+    </com.google.android.material.textfield.TextInputLayout>
+
+    <com.google.android.material.textfield.TextInputLayout
+        android:id="@+id/password_layout"
+        style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:textColorHint="@color/Norway5"
+        app:boxStrokeColor="@color/Norway4"
+        app:endIconMode="password_toggle"
+        app:hintTextColor="@color/Norway4"
+        app:layout_constraintEnd_toStartOf="@+id/guideline_80"
+        app:layout_constraintStart_toStartOf="@+id/guideline_20"
+        app:layout_constraintTop_toBottomOf="@+id/email_layout"
+        app:startIconDrawable="@android:drawable/ic_lock_lock"
+        app:startIconTint="@color/Norway5">
+
+        <EditText
+            android:id="@+id/password_edit_text"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center_horizontal"
+            android:hint="@string/contrasena"
+            android:drawableLeft="@android:drawable/ic_lock_lock"
+            android:inputType="textPassword"
+            android:background=""
+            />
+
+    </com.google.android.material.textfield.TextInputLayout>
+
+    <Button
+        android:id="@+id/login_button"
+        style="@style/Boton1"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="24dp"
+        android:text="Acceder"
+        app:layout_constraintEnd_toStartOf="@+id/guideline_80"
+        app:layout_constraintStart_toStartOf="@+id/guideline_20"
+        app:layout_constraintTop_toBottomOf="@+id/password_layout"/>
+
+
+    <androidx.constraintlayout.widget.Guideline
+        android:id="@+id/guideline_20"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        app:layout_constraintGuide_percent="0.2"/>
+
+    <androidx.constraintlayout.widget.Guideline
+        android:id="@+id/guideline_80"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        app:layout_constraintGuide_percent="0.8"/>
+
+</androidx.constraintlayout.widget.ConstraintLayout>
